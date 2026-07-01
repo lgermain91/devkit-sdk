@@ -1,13 +1,13 @@
 import React, { useCallback } from 'react';
 import ReactFlow, {
   Node,
-  Edge,
   Controls,
   Background,
   useNodesState,
   useEdgesState,
   MarkerType,
 } from 'reactflow';
+import type { Edge } from 'reactflow';
 import 'reactflow/dist/style.css';
 import { Workflow, Step } from '../types/manufacturing';
 
