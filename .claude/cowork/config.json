@@ -1,0 +1,68 @@
+{
+  "project": "manufacturing-app",
+  "description": "Manufacturing Workflow Navigator - React + Vite web application",
+  "roles": [
+    {
+      "name": "Frontend Developer",
+      "responsibilities": [
+        "React component development",
+        "UI/UX implementation with Tailwind CSS",
+        "State management with React hooks",
+        "Component testing with Playwright"
+      ],
+      "scope": ["src/", "manufacturing-app/"]
+    },
+    {
+      "name": "Architecture Lead",
+      "responsibilities": [
+        "Project structure and design decisions",
+        "Technology stack evaluation",
+        "Performance optimization",
+        "Documentation and CLAUDE.md maintenance"
+      ],
+      "scope": ["CLAUDE.md", "vite.config.ts", "package.json", "architecture decisions"]
+    },
+    {
+      "name": "QA Engineer",
+      "responsibilities": [
+        "Test automation with Playwright",
+        "Verification of UI functionality",
+        "Edge case testing",
+        "Performance benchmarking"
+      ],
+      "scope": ["verify-app.mjs", "test scripts", "E2E testing"]
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Feature Development",
+      "steps": [
+        "Create feature branch from master",
+        "Frontend Developer: Implement feature",
+        "Architecture Lead: Review design patterns",
+        "QA Engineer: Verify functionality",
+        "Merge to Colors branch for integration"
+      ]
+    },
+    {
+      "name": "Bug Fix",
+      "steps": [
+        "QA Engineer: Identify and document issue",
+        "Frontend Developer: Implement fix",
+        "Architecture Lead: Verify solution aligns with design",
+        "QA Engineer: Regression testing"
+      ]
+    }
+  ],
+  "communication": {
+    "status_updates": "After each task completion",
+    "blockers": "Immediately escalate",
+    "decision_points": "Document in commit messages and CLAUDE.md"
+  },
+  "success_criteria": {
+    "code_quality": "Passes oxlint without warnings",
+    "functionality": "All verification tests pass",
+    "documentation": "CLAUDE.md kept in sync",
+    "testing": "E2E tests cover happy path and edge cases"
+  ]
+}
